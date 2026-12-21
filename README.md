@@ -1,5 +1,7 @@
 # Kindle 全机型、全固件适配研究 · Kindle all-model, all-firmware research
 
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E8%B5%9E%E5%8A%A9%E6%94%AF%E6%8C%81-1E3A5F?style=flat-square&logo=stripe&logoColor=white)](https://donate.stripe.com/4gM28t88D9zY4pRgTy3ZK09?prefilled_email=pay%40wenjin.jp)
+
 [中文](#中文) | [English](#english)
 
 ---
@@ -71,3 +73,12 @@ While porting Android 7.1 to jailbroken Kindles ([VeraDroid](https://github.com/
 - Statistics are published only in aggregate: no raw user logs, device serials or network details.
 - Not affiliated with Amazon. Jailbreaking and running third-party software on a Kindle is at your own risk.
 - Documents and data under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); code in `tools/` under [MIT](tools/LICENSE). Issues with data from your own model are welcome.
+
+---
+
+## 赞助支持 / Sponsor
+
+如果这个项目对你有帮助，欢迎请作者喝杯咖啡，支持后续维护与新功能开发：
+
+- **Stripe 全球聚合赞助**（支持微信支付 / 支付宝 / Apple Pay / 信用卡，自定义金额）：[点击赞助](https://donate.stripe.com/4gM28t88D9zY4pRgTy3ZK09?prefilled_email=pay%40wenjin.jp)
+- **官网赞助与鸣谢墙**：[veradroid.wenjin.jp/sponsor](https://veradroid.wenjin.jp/sponsor)
